@@ -33,6 +33,7 @@ import{r as React}from"./c-react-4pTqheHv.js";import{p as getPage,F as savePage}
 .mdk-body{margin-top:10px}
 .mdk-body > :first-child{margin-top:0!important}
 .mdk-body .sfc,.mdk-body .nl-eg,.mdk-body .wl-hc{margin-top:0!important}
+.mdk-sub{border-top:1px solid var(--border,rgba(127,127,127,.18));padding-top:12px}.mdk-subh{font-size:12px;letter-spacing:.05em;text-transform:uppercase;opacity:.8;margin-bottom:8px}
 .mdk-bare{min-width:0}.mdk-pair{display:flex;flex-direction:column;gap:16px}.mdk-col > .mdk-bare:last-child .mdk-pair > :last-child{flex:1 1 auto}.mdk-bare > *{margin-top:0!important}.mdk-bare .mmm{margin-top:0}
 .mdk-body.pad-s .mp-pad{min-height:150px;max-height:190px;overflow:auto}
 .mdk-body.pad-m .mp-pad{min-height:260px;max-height:340px;overflow:auto}
